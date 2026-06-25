@@ -1,0 +1,20 @@
+============================================================
+LAB 07 - MULTI-DEVICE SSH AUTOMATION REPORT
+Execution Time: 2026-06-25 01:20:36
+============================================================
+
+SSH to: 192.168.56.11 (MikroTik Router) | Command: ip address print
+Columns: ADDRESS, NETWORK, INTERFACE, VRF
+# ADDRESS           NETWORK       INTERFACE  VRF 
+0 192.168.56.11/24  192.168.56.0  ether1     main
+
+
+--------------------------------------------------
+
+SSH to: 192.168.56.12 (MikroTik Router) | Command: ip address print
+Columns: ADDRESS, NETWORK, INTERFACE, VRF
+# ADDRESS           NETWORK       INTERFACE  VRF 
+0 192.168.56.12/24  192.168.56.0  ether1     main
+
+
+--------------------------------------------------
